@@ -1,0 +1,7 @@
+Hello! I'd be happy to help you with your Sigma web development course.
+
+So, you're asking about the "video tag". The video tag is an HTML element used to include audio or video content in a web page. In the context of our course, we discuss the video tag as part of introducing multimedia elements in HTML.
+
+In Video 8, which starts at timestamp 68 seconds and ends at 72 seconds, we actually show the video tag itself. We explain its basic structure and how to use it to embed video content on a website. So, if you'd like more information about the video tag, I recommend checking out that specific video (Video 8). 
+
+Let me know if there's anything else I can help with!
